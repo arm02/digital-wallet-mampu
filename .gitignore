@@ -1,0 +1,27 @@
+# Binaries
+bin/
+*.exe
+
+# Environment
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Go
+vendor/
+*.test
+
+# Docker
+docker-compose.override.yml
+
+# Swagger generated
+docs/docs.go
+docs/swagger.json
+docs/swagger.yaml
